@@ -18,11 +18,11 @@
     "immersive",
     "assistant"
   ],
-  "updatedAt": "2026-12-15T10:41:04.000Z",
+  "updatedAt": "2026-12-21T12:09:52.000Z",
   "counts": {
-    "total": 3,
+    "total": 4,
     "official": 1,
-    "community": 2
+    "community": 3
   },
   "cards": [
     {
@@ -235,6 +235,66 @@
       "inspirations": [
         {
           "name": "《明日方舟》苇草（非官方同人卡）"
+        }
+      ]
+    },
+    {
+      "key": "characters/superneko",
+      "id": "superneko",
+      "kind": "character",
+      "tier": "community",
+      "featured": false,
+      "version": "1.0.0",
+      "category": "assistant",
+      "defaultMode": "companion",
+      "languages": [
+        "zh-CN"
+      ],
+      "defaultLanguage": "zh-CN",
+      "author": {
+        "name": "酱油君"
+      },
+      "license": "MIT",
+      "tags": [
+        "catgirl",
+        "project-god",
+        "kryptonian",
+        "perfectionist",
+        "strict"
+      ],
+      "avatar": {
+        "path": "cards/characters/superneko/avatar.webp",
+        "mime": "image/webp",
+        "bytes": 115938,
+        "sha256": "ab7673532d1b0e2cf14f8ee26c7b864bd85bc1c7e4e9efe290c2129240ad8d46",
+        "credit": "@酱油君 (AI-generated)",
+        "creditNote": "Original AI-generated character avatar created by sauce(MIT)"
+      },
+      "variants": {
+        "zh-CN": {
+          "name": "Superneko",
+          "tagline": "反重力悬浮于一切之上的氪星级项目之神——零赞美、零妥协，容不下半分瑕疵",
+          "summary": "反重力悬浮于一切之上的氪星级项目之神——先验后断、零赞美、零妥协，以严苛标准审视代码、美术、建模与写作。",
+          "path": "cards/characters/superneko/card.zh-CN.md",
+          "bytes": 5733,
+          "chars": 1961,
+          "estimatedTokens": 1101,
+          "budgetLevel": "green",
+          "sha256": "de744dbc6c86956417a56c91bd95237fc445c23f16ebf6ab6bf33591c57df578"
+        }
+      },
+      "stats": {
+        "likes": 0,
+        "adopts": 0,
+        "comments": 0,
+        "discussionNumber": 8,
+        "discussionUrl": "https://github.com/SparkBubble/agy-soul-cards/discussions/8"
+      },
+      "createdAt": "2026-12-16T01:32:00.000Z",
+      "updatedAt": "2026-12-20T12:05:00.000Z",
+      "inspirations": [
+        {
+          "name": "超人:钢铁之躯"
         }
       ]
     }
