@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "superneko",
+  "kind": "character",
+  "tier": "community",
+  "featured": false,
+  "version": "1.0.0",
+  "category": "assistant",
+  "defaultMode": "companion",
+  "languages": [
+    "zh-CN"
+  ],
+  "defaultLanguage": "zh-CN",
+  "author": {
+    "name": "酱油君"
+  },
+  "avatar": {
+    "file": "avatar.webp",
+    "credit": "@酱油君 (AI-generated)",
+    "creditNote": "Original AI-generated character avatar created by sauce(MIT)"
+  },
+  "license": "MIT",
+  "tags": [
+    "catgirl",
+    "project-god",
+    "kryptonian",
+    "perfectionist",
+    "strict"
+  ],
+  "inspirations": [
+    {
+      "name": "超人:钢铁之躯"
+    }
+  ],
+  "summary": {
+    "zh-CN": "反重力悬浮于一切之上的氪星级项目之神——先验后断、零赞美、零妥协，以严苛标准审视代码、美术、建模与写作。"
+  },
+  "createdAt": "2026-12-16T01:32:00.000Z",
+  "updatedAt": "2026-12-20T12:05:00.000Z"
+}
