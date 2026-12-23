@@ -42,7 +42,7 @@ function makeCardMd({
   name = 'Sample Persona',
   tagline = 'A friendly companion.',
   avatar = '',
-  defaultMode = kind === 'character' ? 'companion' : undefined,
+  defaultMode,
   tags = ['companion'],
   body = 'A clear, helpful companion who explains trade-offs thoughtfully.',
 } = {}) {
@@ -89,7 +89,6 @@ function writeCardBundle(tmpDir, {
     featured: false,
     version: '1.0.0',
     category: 'companion',
-    defaultMode: 'companion',
     languages,
     defaultLanguage,
     author: {
@@ -248,6 +247,27 @@ describe('live repository catalog', () => {
 });
 
 describe('validateCatalog rules', () => {
+  it('accepts mode-free cards and older plugin exports without publishing a mode or changing the category', () => {
+    withTempRepo((tmpDir) => {
+      for (const [slug, category, defaultMode] of [
+        ['new-card', 'immersive', undefined],
+        ['old-a', 'coding', 'immersive'],
+        ['old-b', 'creative', 'companion'],
+      ]) {
+        writeCardBundle(tmpDir, {
+          slug, metaOverrides: { category, defaultMode },
+          variants: { en: makeCardMd({ id: slug, defaultMode }) },
+        });
+      }
+      const { index } = buildCatalogIndex(tmpDir, { writeIndex: false, writePages: false });
+      assert.deepEqual(Object.fromEntries(index.cards.map(c => [c.id, c.category])),
+        { 'new-card': 'immersive', 'old-a': 'coding', 'old-b': 'creative' });
+      assert.ok(index.cards.every(card => !Object.hasOwn(card, 'defaultMode')));
+      writeCardBundle(tmpDir, { slug: 'malformed', metaOverrides: { defaultMode: 'invalid' } });
+      assert.ok(validateCatalog(tmpDir).errors.some(err => err.code === 'meta_default_mode_invalid'));
+    });
+  });
+
   it('rejects official card missing one of the required trilingual variants (zh-CN, en, ja)', () => {
     withTempRepo((tmpDir) => {
       writeCardBundle(tmpDir, {

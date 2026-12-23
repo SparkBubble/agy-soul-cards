@@ -287,7 +287,6 @@ export function buildCatalogIndex(repoRoot, opts = {}) {
       featured: Boolean(card.featured),
       version: card.version,
       category: card.category,
-      defaultMode: card.defaultMode,
       languages: [...card.languages],
       defaultLanguage: card.defaultLanguage,
       author: normalizeAuthor(meta.author),

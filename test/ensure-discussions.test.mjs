@@ -200,7 +200,9 @@ describe('ensure-card-discussions pure helpers', () => {
     // Core metadata
     assert.ok(body.includes('## Gemineko'));
     assert.ok(body.includes('Official'));
+    assert.ok(body.includes('**Category**'));
     assert.ok(body.includes('`companion`'));
+    assert.doesNotMatch(buildDiscussionBody({ ...gemineko, defaultMode: 'immersive' }), /Default Mode|`immersive`/);
     assert.ok(body.includes('`1.0.0`'));
     assert.ok(body.includes('`MIT`'));
     assert.ok(body.includes('[@SparkBubble](https://github.com/SparkBubble)'));

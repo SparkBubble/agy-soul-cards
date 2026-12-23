@@ -11,7 +11,6 @@ assignees: ""
 - **Proposed Name / 建议名称**:
 - **Archetype & Vibe / 性格与风格关键词**:
 - **Preferred Languages / 期望语言**: (e.g. `zh-CN`, `en`, `ja`, or any BCP-47 language)
-- **Recommended Default Mode / 推荐默认模式**: `companion` (clean code + in-character chat) / `immersive` (full roleplay)
 
 ## Personality & Voice Details / 性格与表达细节
 

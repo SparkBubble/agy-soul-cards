@@ -434,15 +434,9 @@ function validateCardDirectory(repoRoot, bucket, slug, errors, warnings) {
     });
   }
 
-  if (bucket.kind === 'character') {
-    if (!VALID_MODES.includes(meta.defaultMode)) {
-      errors.push({
-        file: metaRel,
-        code: 'meta_default_mode_invalid',
-        message: `meta.defaultMode for character cards must be one of: ${VALID_MODES.join(', ')}.`,
-      });
-    }
-  } else if (meta.defaultMode !== undefined && meta.defaultMode !== null && !VALID_MODES.includes(meta.defaultMode)) {
+  // Soul Studio v1.0.3 still exports this legacy field. It is optional and
+  // independent of the browse category, even on a character card.
+  if (meta.defaultMode !== undefined && meta.defaultMode !== null && !VALID_MODES.includes(meta.defaultMode)) {
     errors.push({
       file: metaRel,
       code: 'meta_default_mode_invalid',
@@ -869,7 +863,6 @@ function validateCardDirectory(repoRoot, bucket, slug, errors, warnings) {
     featured: Boolean(meta.featured),
     version: meta.version,
     category: meta.category,
-    defaultMode: bucket.kind === 'character' ? meta.defaultMode : (meta.defaultMode ?? null),
     languages: validLanguages,
     defaultLanguage: meta.defaultLanguage,
     meta,

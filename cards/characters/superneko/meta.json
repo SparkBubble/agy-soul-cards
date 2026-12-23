@@ -6,7 +6,6 @@
   "featured": false,
   "version": "1.0.0",
   "category": "assistant",
-  "defaultMode": "companion",
   "languages": [
     "zh-CN"
   ],

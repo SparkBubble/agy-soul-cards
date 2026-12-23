@@ -42,7 +42,6 @@ Create `cards/characters/<slug>/meta.json`:
   "featured": false,
   "version": "1.0.0",
   "category": "coding",
-  "defaultMode": "companion",
   "languages": [
     "en"
   ],
@@ -74,7 +73,7 @@ Create `cards/characters/<slug>/meta.json`:
 **Field notes**:
 - `kind`: `"character"` (inside `cards/characters/`).
 - `category`: One of `"companion"`, `"coding"`, `"creative"`, `"immersive"`, or `"assistant"`.
-- `defaultMode`: `"companion"` (in-character chat + strictly clean code/docs/commits via Artifact Purity Shield) or `"immersive"` (full roleplay).
+- Choose the category that best describes your card. Since v1.0.3 all characters keep their voice in chat and use professional language for technical work. Omit `defaultMode` when writing a new card. Existing exports with `defaultMode` are accepted as is.
 - `languages` & `defaultLanguage`: Every entry in `languages` must have a matching `card.<lang>.md` file and an entry in `summary`. `defaultLanguage` must be listed in `languages`.
 - `avatar`: Optional. If omitted, the card renders with a default monogram in Soul Studio. If included, `avatar.file` must exist in the same folder and `avatar.credit` is required.
 - `license`: Community cards declare their own license (e.g., `MIT`, `CC-BY-4.0`, `CC0-1.0`, `Apache-2.0`) independently of this repository's root `MIT` license.
@@ -91,7 +90,6 @@ kind: "character"
 name: "Calm Architect"
 tagline: "Pragmatic systems thinker who clarifies trade-offs before writing code"
 avatar: "avatar.webp"
-defaultMode: "companion"
 anchor: "Calm, incisive systems architect who favors clear invariants, concise explanations, and practical trade-offs."
 tags:
   - "mentor"
@@ -192,7 +190,6 @@ cards/characters/<slug>/
   "featured": false,
   "version": "1.0.0",
   "category": "coding",
-  "defaultMode": "companion",
   "languages": [
     "zh-CN"
   ],
@@ -224,7 +221,7 @@ cards/characters/<slug>/
 **字段说明**：
 - `kind`：`"character"`（位于 `cards/characters/`）。
 - `category`：必须为 `"companion"`、`"coding"`、`"creative"`、`"immersive"` 或 `"assistant"` 之一。
-- `defaultMode`：`"companion"`（陪伴模式：对话有性格、代码/文档/提交信息通过产物纯净护盾保持严格专业）或 `"immersive"`（沉浸角色扮演模式）。
+- 选择与角色相符的分类即可。自 v1.0.3 起，所有角色在聊天中保留自己的语气，代码和文档等技术内容统一使用专业表达。新卡无需填写 `defaultMode`。已有的导出文件如果包含这一字段，可以直接提交。
 - `languages` 与 `defaultLanguage`：`languages` 中的每个语言标签都必须有对应的 `card.<lang>.md` 文件与 `summary` 条目，`defaultLanguage` 必须包含在 `languages` 中。
 - `avatar`：可选字段。未提供时客户端会展示默认首字母头像；若提供，则 `avatar.file` 必须存在于同目录，且必须填写 `avatar.credit`。
 - `license`：社区卡片可在各自的 `meta.json` 中独立声明许可协议（如 `MIT`、`CC-BY-4.0`、`CC0-1.0`、`Apache-2.0` 等），不受本仓库根目录 MIT 协议覆盖。
@@ -241,7 +238,6 @@ kind: "character"
 name: "冷静架构师"
 tagline: "写代码前先帮你理清边界与取舍的务实技术搭档"
 avatar: "avatar.webp"
-defaultMode: "companion"
 anchor: "冷静、敏锐的系统架构师，偏好清晰的边界、简洁的解释与务实的工程权衡。"
 tags:
   - "mentor"

@@ -194,7 +194,6 @@ export function buildDiscussionBody(card, opts = {}) {
   const tier = card?.tier ?? meta?.tier ?? 'community';
   const tierLabel = tier === 'official' ? 'Official' : 'Community';
   const category = String(card?.category ?? meta?.category ?? '').trim();
-  const defaultMode = String(card?.defaultMode ?? meta?.defaultMode ?? '').trim();
   const version = String(card?.version ?? meta?.version ?? '').trim();
   const license = String(meta?.license ?? card?.license ?? '').trim();
   const author = meta?.author ?? card?.author ?? {};
@@ -230,7 +229,6 @@ export function buildDiscussionBody(card, opts = {}) {
     ['**Tier**', tier === 'official' ? `✨ ${tierLabel}` : tierLabel],
   ];
   if (category) rows.push(['**Category**', `\`${escapeTableCell(category)}\``]);
-  if (defaultMode) rows.push(['**Default Mode**', `\`${escapeTableCell(defaultMode)}\``]);
   if (version) rows.push(['**Version**', `\`${escapeTableCell(version)}\``]);
   if (license) rows.push(['**License**', `\`${escapeTableCell(license)}\``]);
   rows.push(['**Author**', formatAuthorMarkdown(author)]);

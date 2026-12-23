@@ -19,7 +19,7 @@ Built on a **zero-server static architecture** (inspired by `agy-market-catalog`
       <h3>Gemineko &nbsp;<code>✨ Official Pick</code></h3>
       <p><em>"A bright, playfully tsundere catgirl partner—trying hard to act like a serious pro while her cat ears peek out at the edges."</em></p>
       <ul>
-        <li><strong>Slug</strong>: <code>characters/gemineko</code> · <strong>Tier</strong>: <code>official</code> · <strong>Default Mode</strong>: <code>companion</code></li>
+        <li><strong>Slug</strong>: <code>characters/gemineko</code> · <strong>Tier</strong>: <code>official</code></li>
         <li><strong>Author</strong>: <a href="https://github.com/SparkBubble">SparkBubble</a></li>
         <li><strong>Languages (Trilingual)</strong>:
           <a href="./cards/characters/gemineko/card.zh-CN.md">简体中文 (<code>zh-CN</code>)</a> ·
@@ -89,13 +89,15 @@ agy-soul-cards/
 ### Card Metadata (`meta.json`)
 
 Every card directory contains a `meta.json` (`schemaVersion: 1`) declaring:
-- Identity & taxonomy: `id`, `kind` (`"character"`), `tier` (`"official"` | `"community"`), `featured`, `version`, `category` (`"companion"` | `"coding"` | `"creative"` | `"immersive"` | `"assistant"`), `defaultMode` (`"companion"` | `"immersive"`), `tags`.
+- Identity & taxonomy: `id`, `kind` (`"character"`), `tier` (`"official"` | `"community"`), `featured`, `version`, `category` (`"companion"` | `"coding"` | `"creative"` | `"immersive"` | `"assistant"`), `tags`.
 - Localization: `languages` (array of BCP-47 tags matching `card.<lang>.md` files), `defaultLanguage`, and localized `summary` map.
 - Authorship & rights: `author` (`name`, `github`, `url`), optional `avatar` (`file`, `credit`, `creditNote`), `license`, optional `inspirations`, and ISO-8601 `createdAt` / `updatedAt`.
 
+Since Soul Studio v1.0.3, every card uses its character voice in chat and keeps code, commands, documentation and commit messages professional. Categories such as `companion` and `immersive` only help people browse the catalog. New cards can omit `defaultMode`. Existing cards and exports that include it still work. There is no need to reinstall them.
+
 ### Markdown Card Files (`card.<lang>.md`)
 
-Each language file uses JSON-quoted YAML frontmatter (`schemaVersion`, `id`, `kind`, `name`, `tagline`, `avatar`, `defaultMode`, `anchor`, `tags`, `createdAt`, `updatedAt`) followed by pure free-form Markdown compatible with `agy-soul` (including `{{char}}` / `{{user}}` macros and body `---` horizontal rules).
+Each language file uses JSON-quoted YAML frontmatter (`schemaVersion`, `id`, `kind`, `name`, `tagline`, `avatar`, `anchor`, `tags`, `createdAt`, `updatedAt`) followed by pure free-form Markdown compatible with `agy-soul` (including `{{char}}` / `{{user}}` macros and body `---` horizontal rules).
 
 ---
 

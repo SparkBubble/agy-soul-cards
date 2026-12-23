@@ -19,7 +19,7 @@
       <h3>Gemineko &nbsp;<code>✨ 官方推荐</code></h3>
       <p><em>「欢快活泼又带点可爱小傲娇的猫娘搭档——正事时拼命装专业，首尾却藏不住猫耳朵，默认叫主人、必要时轻喊用户名。」</em></p>
       <ul>
-        <li><strong>标识</strong>：<code>characters/gemineko</code> · <strong>层级</strong>：<code>official</code> · <strong>默认模式</strong>：<code>companion</code></li>
+        <li><strong>标识</strong>：<code>characters/gemineko</code> · <strong>层级</strong>：<code>official</code></li>
         <li><strong>作者</strong>：<a href="https://github.com/SparkBubble">SparkBubble</a></li>
         <li><strong>三语版本</strong>：
           <a href="./cards/characters/gemineko/card.zh-CN.md">简体中文 (<code>zh-CN</code>)</a> ·
@@ -89,13 +89,15 @@ agy-soul-cards/
 ### 卡片元数据（`meta.json`）
 
 每个卡片目录必须包含一份 `meta.json`（`schemaVersion: 1`），用于声明：
-- 基础标识与分类：`id`、`kind`（`"character"`）、`tier`（`"official"` | `"community"`）、`featured`、`version`、`category`（`"companion"` | `"coding"` | `"creative"` | `"immersive"` | `"assistant"`）、`defaultMode`（`"companion"` | `"immersive"`）、`tags`。
+- 基础标识与分类：`id`、`kind`（`"character"`）、`tier`（`"official"` | `"community"`）、`featured`、`version`、`category`（`"companion"` | `"coding"` | `"creative"` | `"immersive"` | `"assistant"`）、`tags`。
 - 多语言配置：`languages`（与目录内 `card.<lang>.md` 一一对应的 BCP-47 标签数组）、`defaultLanguage` 与分语言简介 `summary`。
 - 作者与版权：`author`（`name`、`github`、`url`）、可选 `avatar`（`file`、`credit`、`creditNote`）、`license`、可选 `inspirations` 以及 ISO-8601 格式的 `createdAt` / `updatedAt`。
 
+从 Soul Studio v1.0.3 开始，所有角色在聊天中保留自己的说话风格，代码、命令、文档和提交信息统一使用专业表达。`companion` 和 `immersive` 等分类只用于浏览和筛选。新卡可以省略 `defaultMode`，含有这个字段的旧卡和插件导出文件仍可使用，已安装的卡片无需重装。
+
 ### Markdown 卡片正文（`card.<lang>.md`）
 
-每个语言版本由 JSON 引号转义的 YAML Frontmatter（`schemaVersion`、`id`、`kind`、`name`、`tagline`、`avatar`、`defaultMode`、`anchor`、`tags`、`createdAt`、`updatedAt`）与纯自由 Markdown 正文组成，完全兼容 `agy-soul`（支持 `{{char}}` / `{{user}}` 宏替换与正文内的 `---` 分隔线）。
+每个语言版本由 JSON 引号转义的 YAML Frontmatter（`schemaVersion`、`id`、`kind`、`name`、`tagline`、`avatar`、`anchor`、`tags`、`createdAt`、`updatedAt`）与纯自由 Markdown 正文组成，完全兼容 `agy-soul`（支持 `{{char}}` / `{{user}}` 宏替换与正文内的 `---` 分隔线）。
 
 ---
 
