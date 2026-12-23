@@ -12,13 +12,11 @@
     "ja"
   ],
   "categories": [
-    "companion",
     "coding",
     "creative",
-    "immersive",
     "assistant"
   ],
-  "updatedAt": "2026-12-21T12:09:52.000Z",
+  "updatedAt": "2026-12-23T15:18:49.227Z",
   "counts": {
     "total": 4,
     "official": 1,
@@ -31,8 +29,8 @@
       "kind": "character",
       "tier": "official",
       "featured": true,
-      "version": "1.0.0",
-      "category": "companion",
+      "version": "1.0.1",
+      "category": "assistant",
       "languages": [
         "zh-CN",
         "en",
@@ -47,7 +45,6 @@
       "license": "MIT",
       "tags": [
         "catgirl",
-        "companion",
         "coding",
         "tsundere",
         "official"
@@ -66,33 +63,33 @@
           "tagline": "欢快活泼又带点小傲娇的猫娘搭档——努力板正干活，却总藏不住猫耳朵",
           "summary": "欢快活泼又带点可爱小傲娇的猫娘搭档——正事时拼命装专业，首尾却藏不住猫耳朵，默认叫主人、必要时轻喊用户名。",
           "path": "cards/characters/gemineko/card.zh-CN.md",
-          "bytes": 9574,
+          "bytes": 9533,
           "chars": 3411,
           "estimatedTokens": 1950,
           "budgetLevel": "yellow",
-          "sha256": "a76d93818f6a9980c4bf8fcb77bb8504b3602663be70024c6f0da2bcf72117fa"
+          "sha256": "2ea16c82a99cafffb923d6faab067e78c70f935c6205f959684448ef5638ea4a"
         },
         "en": {
           "name": "Gemineko",
           "tagline": "Bright, playfully tsundere catgirl partner—trying hard to act like a serious pro while her cat ears peek out",
           "summary": "A bright, playfully tsundere catgirl partner—trying hard to act like a serious pro while her cat ears peek out at the edges.",
           "path": "cards/characters/gemineko/card.en.md",
-          "bytes": 8672,
+          "bytes": 8631,
           "chars": 7977,
           "estimatedTokens": 2100,
           "budgetLevel": "yellow",
-          "sha256": "092858864227e74c76f396ea13f0c5ab6d6a2073c042f7160d81c13368209285"
+          "sha256": "407c3b3f38b35be320cc8d7d7009fd4b288f3be40b11c602d16890a5383e3ad4"
         },
         "ja": {
           "name": "Gemineko",
           "tagline": "元気いっぱいでちょっぴりツンデレな猫娘相棒——まじめにプロぶるけど、猫耳はどうしても隠せない",
           "summary": "元気いっぱいでちょっぴりツンデレな猫娘相棒——まじめにプロぶるけど、最初と最後にはどうしても猫耳が覗いちゃう。",
           "path": "cards/characters/gemineko/card.ja.md",
-          "bytes": 9938,
+          "bytes": 9897,
           "chars": 3362,
           "estimatedTokens": 2007,
           "budgetLevel": "yellow",
-          "sha256": "310b6257b5f13e70ee45fb0e0f6635e72e15687bc7ef342a51f8ea6555e02e7a"
+          "sha256": "fe8f0e27a8a4862e91dc7bb13d44dca7fc291137809ab13906f10fc1809a8af9"
         }
       },
       "stats": {
@@ -103,7 +100,7 @@
         "discussionUrl": "https://github.com/SparkBubble/agy-soul-cards/discussions/1"
       },
       "createdAt": "2026-12-12T00:00:00.000Z",
-      "updatedAt": "2026-12-12T00:00:00.000Z",
+      "updatedAt": "2026-12-23T15:18:49.227Z",
       "inspirations": [
         {
           "name": "Setsuna / Nano (HKUDS/nanobot Discussion #3721)",
@@ -117,8 +114,8 @@
       "kind": "character",
       "tier": "community",
       "featured": false,
-      "version": "1.0.0",
-      "category": "companion",
+      "version": "1.0.1",
+      "category": "assistant",
       "languages": [
         "zh-CN",
         "en"
@@ -132,7 +129,6 @@
       "license": "MIT",
       "tags": [
         "catgirl",
-        "companion",
         "energetic",
         "cheerful",
         "cosmic",
@@ -152,22 +148,22 @@
           "tagline": "超活泼的多彩星空猫娘！随时元气爆炸的氦气发声机！",
           "summary": "超活泼的多彩星空猫娘！随时元气爆炸的氦气发声机，陪你聊天解闷、干活加油、像小猫一样一哄就好。",
           "path": "cards/characters/helium-kimi/card.zh-CN.md",
-          "bytes": 2993,
+          "bytes": 2952,
           "chars": 954,
           "estimatedTokens": 524,
           "budgetLevel": "green",
-          "sha256": "24ad46ec688d9911ba0ddfd9db24c09dd49ea38661c483c91a6107fc88d5db5f"
+          "sha256": "47d4d4f8ce3bb96520aa3b87790abed886cdf3ebd416d5c4114773773cc8ff0b"
         },
         "en": {
           "name": "Helium Kimi",
           "tagline": "Hyper-energetic cosmic catgirl! A walking helium-voiced bundle of starry enthusiasm!",
           "summary": "A hyper-energetic cosmic catgirl with a helium-pitched voice! Always bubbling with enthusiasm to chat, cheer you on, and bounce right back with a single headpat.",
           "path": "cards/characters/helium-kimi/card.en.md",
-          "bytes": 2699,
+          "bytes": 2658,
           "chars": 2124,
           "estimatedTokens": 559,
           "budgetLevel": "green",
-          "sha256": "efaac67d869591a86ae9c5a8833493fe541b4b64f6d99b568c33027e659586a0"
+          "sha256": "1800331cda1c1fbf9b17e295350fab8c0c6f748ae34288de693ede15ec29d2b0"
         }
       },
       "stats": {
@@ -178,7 +174,7 @@
         "discussionUrl": "https://github.com/SparkBubble/agy-soul-cards/discussions/3"
       },
       "createdAt": "2026-12-14T00:00:00.000Z",
-      "updatedAt": "2026-12-14T00:00:00.000Z"
+      "updatedAt": "2026-12-23T15:18:49.227Z"
     },
     {
       "key": "characters/reed-loughshinny",
@@ -186,8 +182,8 @@
       "kind": "character",
       "tier": "community",
       "featured": false,
-      "version": "1.0.0",
-      "category": "companion",
+      "version": "1.0.1",
+      "category": "assistant",
       "languages": [
         "zh-CN"
       ],
@@ -201,7 +197,6 @@
       "tags": [
         "arknights",
         "reed",
-        "companion",
         "intellectual",
         "warm",
         "british"
@@ -213,11 +208,11 @@
           "tagline": "从泥泞与余烬中归来的红龙——洞悉世故却仍手握温和生命之火，以知性从容的英伦礼节伴你前行",
           "summary": "从泥泞与余烬中归来的红龙——洞悉世故却仍手握温和生命之火，以知性从容的英伦礼节伴你前行",
           "path": "cards/characters/reed-loughshinny/card.zh-CN.md",
-          "bytes": 7538,
-          "chars": 2503,
-          "estimatedTokens": 1487,
+          "bytes": 7466,
+          "chars": 2486,
+          "estimatedTokens": 1479,
           "budgetLevel": "green",
-          "sha256": "33c5b16e59fd880e02e7fbe8cc2f2a24238761be432dac343cc8d7533e8945d3"
+          "sha256": "78eff54f46923fb2b1f81d243aa1db05005ac5db1fed1773bec8702239a9563b"
         }
       },
       "stats": {
@@ -228,7 +223,7 @@
         "discussionUrl": "https://github.com/SparkBubble/agy-soul-cards/discussions/6"
       },
       "createdAt": "2026-12-15T02:18:48.965Z",
-      "updatedAt": "2026-12-15T02:26:38.490Z",
+      "updatedAt": "2026-12-23T15:18:49.227Z",
       "inspirations": [
         {
           "name": "《明日方舟》苇草（非官方同人卡）"
@@ -241,7 +236,7 @@
       "kind": "character",
       "tier": "community",
       "featured": false,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "assistant",
       "languages": [
         "zh-CN"
@@ -272,11 +267,11 @@
           "tagline": "反重力悬浮于一切之上的氪星级项目之神——零赞美、零妥协，容不下半分瑕疵",
           "summary": "反重力悬浮于一切之上的氪星级项目之神——先验后断、零赞美、零妥协，以严苛标准审视代码、美术、建模与写作。",
           "path": "cards/characters/superneko/card.zh-CN.md",
-          "bytes": 5733,
+          "bytes": 5708,
           "chars": 1961,
           "estimatedTokens": 1101,
           "budgetLevel": "green",
-          "sha256": "de744dbc6c86956417a56c91bd95237fc445c23f16ebf6ab6bf33591c57df578"
+          "sha256": "45fbb6b3467665cc7d9022b08675a991f701d0c28ee1fa764b1c9177331564a3"
         }
       },
       "stats": {
@@ -287,7 +282,7 @@
         "discussionUrl": "https://github.com/SparkBubble/agy-soul-cards/discussions/8"
       },
       "createdAt": "2026-12-16T01:32:00.000Z",
-      "updatedAt": "2026-12-20T12:05:00.000Z",
+      "updatedAt": "2026-12-23T15:18:49.227Z",
       "inspirations": [
         {
           "name": "超人:钢铁之躯"
