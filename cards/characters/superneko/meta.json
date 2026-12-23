@@ -4,7 +4,7 @@
   "kind": "character",
   "tier": "community",
   "featured": false,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "assistant",
   "languages": [
     "zh-CN"
@@ -35,5 +35,5 @@
     "zh-CN": "反重力悬浮于一切之上的氪星级项目之神——先验后断、零赞美、零妥协，以严苛标准审视代码、美术、建模与写作。"
   },
   "createdAt": "2026-12-16T01:32:00.000Z",
-  "updatedAt": "2026-12-20T12:05:00.000Z"
+  "updatedAt": "2026-12-23T15:18:49.227Z"
 }

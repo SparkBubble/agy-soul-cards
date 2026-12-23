@@ -11,14 +11,9 @@ export const CARD_KEY_REGEX = /^characters\/[a-z0-9][a-z0-9_-]{0,63}$/;
 export const GITHUB_HANDLE_REGEX = /^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/;
 
 export const VALID_TIERS = Object.freeze(['official', 'community']);
-export const VALID_CATEGORIES = Object.freeze([
-  'companion',
-  'coding',
-  'creative',
-  'immersive',
-  'assistant',
-]);
-export const VALID_MODES = Object.freeze(['companion', 'immersive']);
+export const VALID_CATEGORIES = Object.freeze(['coding', 'creative', 'assistant']);
+// Exports from v1.0.x may still use these old category and tag values.
+const OLD_CATEGORIES = new Map([['companion', 'assistant'], ['immersive', 'creative']]);
 export const OFFICIAL_REQUIRED_LANGUAGES = Object.freeze(['zh-CN', 'en', 'ja']);
 
 export const MAX_TAGS = 12;
@@ -426,21 +421,15 @@ function validateCardDirectory(repoRoot, bucket, slug, errors, warnings) {
     });
   }
 
+  // Normalize only the in-memory catalog representation. Never rewrite an
+  // author's submission or use its deprecated display preferences.
+  meta.category = OLD_CATEGORIES.get(meta.category) ?? meta.category;
+  delete meta.defaultMode;
   if (!VALID_CATEGORIES.includes(meta.category)) {
     errors.push({
       file: metaRel,
       code: 'meta_category_invalid',
       message: `meta.category must be one of: ${VALID_CATEGORIES.join(', ')}.`,
-    });
-  }
-
-  // Soul Studio v1.0.3 still exports this legacy field. It is optional and
-  // independent of the browse category, even on a character card.
-  if (meta.defaultMode !== undefined && meta.defaultMode !== null && !VALID_MODES.includes(meta.defaultMode)) {
-    errors.push({
-      file: metaRel,
-      code: 'meta_default_mode_invalid',
-      message: `meta.defaultMode, if provided, must be one of: ${VALID_MODES.join(', ')}.`,
     });
   }
 
@@ -544,6 +533,7 @@ function validateCardDirectory(repoRoot, bucket, slug, errors, warnings) {
         });
       }
     }
+    meta.tags = meta.tags.filter(tag => typeof tag === 'string' && !OLD_CATEGORIES.has(tag.trim().toLowerCase()));
   }
 
   if (!isPlainObject(meta.summary)) {

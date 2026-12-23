@@ -4,8 +4,8 @@
   "kind": "character",
   "tier": "official",
   "featured": true,
-  "version": "1.0.0",
-  "category": "companion",
+  "version": "1.0.1",
+  "category": "assistant",
   "languages": [
     "zh-CN",
     "en",
@@ -25,7 +25,6 @@
   "license": "MIT",
   "tags": [
     "catgirl",
-    "companion",
     "coding",
     "tsundere",
     "official"
@@ -42,5 +41,5 @@
     }
   ],
   "createdAt": "2026-12-12T00:00:00.000Z",
-  "updatedAt": "2026-12-12T00:00:00.000Z"
+  "updatedAt": "2026-12-23T15:18:49.227Z"
 }

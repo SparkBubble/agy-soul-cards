@@ -4,8 +4,8 @@
   "kind": "character",
   "tier": "community",
   "featured": false,
-  "version": "1.0.0",
-  "category": "companion",
+  "version": "1.0.1",
+  "category": "assistant",
   "languages": [
     "zh-CN",
     "en"
@@ -24,7 +24,6 @@
   "license": "MIT",
   "tags": [
     "catgirl",
-    "companion",
     "energetic",
     "cheerful",
     "cosmic",
@@ -35,5 +34,5 @@
     "en": "A hyper-energetic cosmic catgirl with a helium-pitched voice! Always bubbling with enthusiasm to chat, cheer you on, and bounce right back with a single headpat."
   },
   "createdAt": "2026-12-14T00:00:00.000Z",
-  "updatedAt": "2026-12-14T00:00:00.000Z"
+  "updatedAt": "2026-12-23T15:18:49.227Z"
 }

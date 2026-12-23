@@ -89,11 +89,11 @@ agy-soul-cards/
 ### Card Metadata (`meta.json`)
 
 Every card directory contains a `meta.json` (`schemaVersion: 1`) declaring:
-- Identity & taxonomy: `id`, `kind` (`"character"`), `tier` (`"official"` | `"community"`), `featured`, `version`, `category` (`"companion"` | `"coding"` | `"creative"` | `"immersive"` | `"assistant"`), `tags`.
+- Identity & taxonomy: `id`, `kind` (`"character"`), `tier` (`"official"` | `"community"`), `featured`, `version`, `category` (`"coding"` | `"creative"` | `"assistant"`), `tags`.
 - Localization: `languages` (array of BCP-47 tags matching `card.<lang>.md` files), `defaultLanguage`, and localized `summary` map.
 - Authorship & rights: `author` (`name`, `github`, `url`), optional `avatar` (`file`, `credit`, `creditNote`), `license`, optional `inspirations`, and ISO-8601 `createdAt` / `updatedAt`.
 
-Since Soul Studio v1.0.3, every card uses its character voice in chat and keeps code, commands, documentation and commit messages professional. Categories such as `companion` and `immersive` only help people browse the catalog. New cards can omit `defaultMode`. Existing cards and exports that include it still work. There is no need to reinstall them.
+Since Soul Studio v1.0.3, every card uses its character voice in chat and keeps code, commands, documentation and commit messages professional. Categories only help people browse the catalog. Earlier cards and exports still work.
 
 ### Markdown Card Files (`card.<lang>.md`)
 

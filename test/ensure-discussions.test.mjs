@@ -61,7 +61,6 @@ function writeSampleCard(tmpDir, {
     featured: false,
     version: '1.2.0',
     category: 'coding',
-    defaultMode: 'companion',
     languages,
     defaultLanguage,
     author,
@@ -92,7 +91,6 @@ function writeSampleCard(tmpDir, {
         name: typeof name === 'object' ? name[lang] : name,
         tagline: `Tagline for ${slug} (${lang})`,
         avatar: avatarFile || '',
-        defaultMode: 'companion',
         tags: ['coding'],
         createdAt: '2026-12-12T00:00:00.000Z',
         updatedAt: '2026-12-12T00:00:00.000Z',
@@ -201,9 +199,9 @@ describe('ensure-card-discussions pure helpers', () => {
     assert.ok(body.includes('## Gemineko'));
     assert.ok(body.includes('Official'));
     assert.ok(body.includes('**Category**'));
-    assert.ok(body.includes('`companion`'));
+    assert.ok(body.includes('`assistant`'));
     assert.doesNotMatch(buildDiscussionBody({ ...gemineko, defaultMode: 'immersive' }), /Default Mode|`immersive`/);
-    assert.ok(body.includes('`1.0.0`'));
+    assert.ok(body.includes('`' + gemineko.version + '`'));
     assert.ok(body.includes('`MIT`'));
     assert.ok(body.includes('[@SparkBubble](https://github.com/SparkBubble)'));
     assert.ok(body.includes('`catgirl`'));

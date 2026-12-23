@@ -43,7 +43,7 @@ function makeCardMd({
   tagline = 'A friendly companion.',
   avatar = '',
   defaultMode,
-  tags = ['companion'],
+  tags = ['assistant'],
   body = 'A clear, helpful companion who explains trade-offs thoughtfully.',
 } = {}) {
   const fm = {
@@ -88,7 +88,7 @@ function writeCardBundle(tmpDir, {
     tier: 'community',
     featured: false,
     version: '1.0.0',
-    category: 'companion',
+    category: 'assistant',
     languages,
     defaultLanguage,
     author: {
@@ -98,7 +98,7 @@ function writeCardBundle(tmpDir, {
     },
     ...(avatarFile ? { avatar: { file: avatarFile, credit: 'Test Artist', creditNote: 'Original test art' } } : {}),
     license: 'MIT',
-    tags: ['test', 'companion'],
+    tags: ['test', 'assistant'],
     summary: defaultSummary,
     createdAt: '2026-12-12T00:00:00.000Z',
     updatedAt: '2026-12-12T00:00:00.000Z',
@@ -194,6 +194,14 @@ describe('live repository catalog', () => {
 
     assert.equal(run1.json, run2.json, 'repeated builds must be byte-for-byte identical');
     assert.equal(run1.index.schemaVersion, 1);
+    assert.deepEqual(run1.index.categories, ['coding', 'creative', 'assistant']);
+    assert.doesNotMatch(run1.json, /"defaultMode"|"companion"|"immersive"/);
+    for (const card of run1.index.cards) {
+      for (const variant of Object.values(card.variants)) {
+        const md = fs.readFileSync(path.join(REPO_ROOT, variant.path), 'utf8');
+        assert.doesNotMatch(md, /^defaultMode:|^  - "(companion|immersive)"|Companion 模式准则/m);
+      }
+    }
     assert.equal(run1.index.catalogId, 'sparkbubble/agy-soul-cards');
     assert.deepEqual(run1.index.languageFallbackOrder, ['zh-CN', 'en', 'ja']);
 
@@ -247,24 +255,27 @@ describe('live repository catalog', () => {
 });
 
 describe('validateCatalog rules', () => {
-  it('accepts mode-free cards and older plugin exports without publishing a mode or changing the category', () => {
+  it('normalizes retired categories in old exports while preserving the author’s active category', () => {
     withTempRepo((tmpDir) => {
       for (const [slug, category, defaultMode] of [
-        ['new-card', 'immersive', undefined],
+        ['new-card', 'assistant', undefined],
         ['old-a', 'coding', 'immersive'],
         ['old-b', 'creative', 'companion'],
+        ['old-c', 'companion', 'immersive'],
+        ['old-d', 'immersive', 'companion'],
       ]) {
         writeCardBundle(tmpDir, {
-          slug, metaOverrides: { category, defaultMode },
+          slug, metaOverrides: { category, defaultMode, tags: ['test', 'companion', 'immersive'] },
           variants: { en: makeCardMd({ id: slug, defaultMode }) },
         });
       }
       const { index } = buildCatalogIndex(tmpDir, { writeIndex: false, writePages: false });
       assert.deepEqual(Object.fromEntries(index.cards.map(c => [c.id, c.category])),
-        { 'new-card': 'immersive', 'old-a': 'coding', 'old-b': 'creative' });
+        { 'new-card': 'assistant', 'old-a': 'coding', 'old-b': 'creative', 'old-c': 'assistant', 'old-d': 'creative' });
       assert.ok(index.cards.every(card => !Object.hasOwn(card, 'defaultMode')));
-      writeCardBundle(tmpDir, { slug: 'malformed', metaOverrides: { defaultMode: 'invalid' } });
-      assert.ok(validateCatalog(tmpDir).errors.some(err => err.code === 'meta_default_mode_invalid'));
+      for (const card of index.cards) assert.deepEqual(card.tags, ['test']);
+      writeCardBundle(tmpDir, { slug: 'malformed', metaOverrides: { category: 'invalid' } });
+      assert.ok(validateCatalog(tmpDir).errors.some(err => err.code === 'meta_category_invalid'));
     });
   });
 

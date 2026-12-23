@@ -14,7 +14,7 @@ assignees: ""
 
 ## Personality & Voice Details / 性格与表达细节
 
-<!-- Describe tone, habits, catchphrases, boundaries, or coding companionship style / 描述说话口吻、口癖、互动节奏、代码协作偏好等 -->
+<!-- Describe tone, habits, catchphrases, boundaries, or coding preferences / 描述说话口吻、口癖、互动节奏、代码协作偏好等 -->
 
 ## Inspirations or References (Optional) / 灵感或参考（可选）
 

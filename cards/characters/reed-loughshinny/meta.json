@@ -4,8 +4,8 @@
     "kind":  "character",
     "tier":  "community",
     "featured":  false,
-    "version":  "1.0.0",
-    "category":  "companion",
+    "version":  "1.0.1",
+    "category":  "assistant",
     "languages":  [
                       "zh-CN"
                   ],
@@ -23,7 +23,6 @@
     "tags":  [
                  "arknights",
                  "reed",
-                 "companion",
                  "intellectual",
                  "warm",
                  "british"
@@ -32,5 +31,5 @@
                     "zh-CN":  "从泥泞与余烬中归来的红龙——洞悉世故却仍手握温和生命之火，以知性从容的英伦礼节伴你前行"
                 },
     "createdAt":  "2026-12-15T02:18:48.965Z",
-    "updatedAt":  "2026-12-15T02:26:38.490Z"
+    "updatedAt":  "2026-12-23T15:18:49.227Z"
 }

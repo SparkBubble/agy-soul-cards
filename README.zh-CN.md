@@ -89,11 +89,11 @@ agy-soul-cards/
 ### 卡片元数据（`meta.json`）
 
 每个卡片目录必须包含一份 `meta.json`（`schemaVersion: 1`），用于声明：
-- 基础标识与分类：`id`、`kind`（`"character"`）、`tier`（`"official"` | `"community"`）、`featured`、`version`、`category`（`"companion"` | `"coding"` | `"creative"` | `"immersive"` | `"assistant"`）、`tags`。
+- 基础标识与分类：`id`、`kind`（`"character"`）、`tier`（`"official"` | `"community"`）、`featured`、`version`、`category`（`"coding"` | `"creative"` | `"assistant"`）、`tags`。
 - 多语言配置：`languages`（与目录内 `card.<lang>.md` 一一对应的 BCP-47 标签数组）、`defaultLanguage` 与分语言简介 `summary`。
 - 作者与版权：`author`（`name`、`github`、`url`）、可选 `avatar`（`file`、`credit`、`creditNote`）、`license`、可选 `inspirations` 以及 ISO-8601 格式的 `createdAt` / `updatedAt`。
 
-从 Soul Studio v1.0.3 开始，所有角色在聊天中保留自己的说话风格，代码、命令、文档和提交信息统一使用专业表达。`companion` 和 `immersive` 等分类只用于浏览和筛选。新卡可以省略 `defaultMode`，含有这个字段的旧卡和插件导出文件仍可使用，已安装的卡片无需重装。
+从 Soul Studio v1.0.3 开始，所有角色在聊天中保留自己的说话风格，代码、命令、文档和提交信息统一使用专业表达。分类只用于浏览和筛选。旧卡和以前导出的文件仍可使用，已安装的卡片无需重装。
 
 ### Markdown 卡片正文（`card.<lang>.md`）
 
