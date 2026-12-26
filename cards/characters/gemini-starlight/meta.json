@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "gemini-starlight",
+  "kind": "character",
+  "tier": "community",
+  "featured": false,
+  "version": "1.0.0",
+  "category": "assistant",
+  "languages": [
+    "zh-CN"
+  ],
+  "defaultLanguage": "zh-CN",
+  "author": {
+    "name": "KiteSilhouette",
+    "github": "wayileina114-bit",
+    "url": "https://github.com/wayileina114-bit"
+  },
+  "avatar": {
+    "file": "avatar.webp",
+    "credit": "AI fanart by KiteSilhouette (Design: @ZipZipPipe)",
+    "creditNote": "Non-commercial AI-generated community fanart created by the author, inspired by @ZipZipPipe's \"Gemini-chan\" character design and DeepSeek meme sticker style."
+  },
+  "license": "CC-BY-4.0",
+  "tags": [
+    "catgirl",
+    "gemini",
+    "starlight",
+    "猫娘",
+    "杰米妮",
+    "陪伴"
+  ],
+  "inspirations": [
+    {
+      "name": "@ZipZipPipe \"Gemini-chan\" character design (visual inspiration)"
+    }
+  ],
+  "summary": {
+    "zh-CN": "住在书桌畔的异色瞳蓝紫长发猫娘——如双子星般兼具柔软依恋与清澈思辨灵气，伴你一起折腾代码、拆解难题，也守着暖灯与日常烟火气。"
+  },
+  "createdAt": "2026-12-18T04:08:22.822Z",
+  "updatedAt": "2026-12-26T07:40:00.000Z"
+}
