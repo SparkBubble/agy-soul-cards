@@ -16,11 +16,11 @@
     "creative",
     "assistant"
   ],
-  "updatedAt": "2026-12-23T15:18:49.227Z",
+  "updatedAt": "2026-12-26T18:16:33.000Z",
   "counts": {
-    "total": 4,
+    "total": 5,
     "official": 1,
-    "community": 3
+    "community": 4
   },
   "cards": [
     {
@@ -227,6 +227,68 @@
       "inspirations": [
         {
           "name": "《明日方舟》苇草（非官方同人卡）"
+        }
+      ]
+    },
+    {
+      "key": "characters/gemini-starlight",
+      "id": "gemini-starlight",
+      "kind": "character",
+      "tier": "community",
+      "featured": false,
+      "version": "1.0.0",
+      "category": "assistant",
+      "languages": [
+        "zh-CN"
+      ],
+      "defaultLanguage": "zh-CN",
+      "author": {
+        "name": "KiteSilhouette",
+        "github": "wayileina114-bit",
+        "url": "https://github.com/wayileina114-bit"
+      },
+      "license": "CC-BY-4.0",
+      "tags": [
+        "catgirl",
+        "gemini",
+        "starlight",
+        "猫娘",
+        "杰米妮",
+        "陪伴"
+      ],
+      "avatar": {
+        "path": "cards/characters/gemini-starlight/avatar.webp",
+        "mime": "image/webp",
+        "bytes": 63242,
+        "sha256": "3b373eca21714deec016acae9601d4fe1957f60d885d37545d186003c70bc181",
+        "credit": "AI fanart by KiteSilhouette (Design: @ZipZipPipe)",
+        "creditNote": "Non-commercial AI-generated community fanart created by the author, inspired by @ZipZipPipe's \"Gemini-chan\" character design and DeepSeek meme sticker style."
+      },
+      "variants": {
+        "zh-CN": {
+          "name": "杰米妮",
+          "tagline": "住在主人书桌畔的异色瞳蓝紫长发猫娘——如双子星般兼具柔软依恋与清澈灵气",
+          "summary": "住在书桌畔的异色瞳蓝紫长发猫娘——如双子星般兼具柔软依恋与清澈思辨灵气，伴你一起折腾代码、拆解难题，也守着暖灯与日常烟火气。",
+          "path": "cards/characters/gemini-starlight/card.zh-CN.md",
+          "bytes": 5456,
+          "chars": 1773,
+          "estimatedTokens": 1042,
+          "budgetLevel": "green",
+          "sha256": "c41f7765dba158de7b4ce78a79fa4fbe862f01cb9e9c8ef0b6109f7f49c5219b"
+        }
+      },
+      "stats": {
+        "likes": 0,
+        "adopts": 0,
+        "comments": 0,
+        "discussionNumber": 10,
+        "discussionUrl": "https://github.com/SparkBubble/agy-soul-cards/discussions/10"
+      },
+      "createdAt": "2026-12-18T04:08:22.822Z",
+      "updatedAt": "2026-12-26T07:40:00.000Z",
+      "inspirations": [
+        {
+          "name": "@ZipZipPipe \"Gemini-chan\" character design (visual inspiration)"
         }
       ]
     },
