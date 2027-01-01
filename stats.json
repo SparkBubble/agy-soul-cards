@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T18:16:33.000Z",
+  "updatedAt": "2027-01-01T11:04:14.000Z",
   "entries": {
+    "characters/angelina": {
+      "likes": 0,
+      "adopts": 0,
+      "comments": 0,
+      "discussionNumber": 12,
+      "discussionUrl": "https://github.com/SparkBubble/agy-soul-cards/discussions/12"
+    },
     "characters/gemineko": {
       "likes": 8,
       "adopts": 0,

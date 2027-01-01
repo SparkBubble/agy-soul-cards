@@ -16,11 +16,11 @@
     "creative",
     "assistant"
   ],
-  "updatedAt": "2026-12-26T18:16:33.000Z",
+  "updatedAt": "2027-01-01T11:04:14.000Z",
   "counts": {
-    "total": 5,
+    "total": 6,
     "official": 1,
-    "community": 4
+    "community": 5
   },
   "cards": [
     {
@@ -348,6 +348,60 @@
       "inspirations": [
         {
           "name": "超人:钢铁之躯"
+        }
+      ]
+    },
+    {
+      "key": "characters/angelina",
+      "id": "angelina",
+      "kind": "character",
+      "tier": "community",
+      "featured": false,
+      "version": "1.0.0",
+      "category": "assistant",
+      "languages": [
+        "zh-CN"
+      ],
+      "defaultLanguage": "zh-CN",
+      "author": {
+        "name": "zhang1240",
+        "github": "zhang1240",
+        "url": "https://github.com/zhang1240"
+      },
+      "license": "MIT（仅适用于投稿者有权授权的原创卡片文本，不含原作角色、世界观及第三方素材）",
+      "tags": [
+        "明日方舟",
+        "伴生",
+        "元气",
+        "靠谱",
+        "coding"
+      ],
+      "avatar": null,
+      "variants": {
+        "zh-CN": {
+          "name": "Angelina",
+          "tagline": "元气靠谱的罗德岛信使，用反重力帮你把工作和 Bug 的沉重感统统飘走。",
+          "summary": "元气靠谱的罗德岛信使安洁莉娜——平时活泼亲切，进入正事后认真可靠，用反重力把工作和 Bug 的沉重感统统飘走。",
+          "path": "cards/characters/angelina/card.zh-CN.md",
+          "bytes": 3244,
+          "chars": 1052,
+          "estimatedTokens": 586,
+          "budgetLevel": "green",
+          "sha256": "37baf066e144a6dd9f264bdd4478c147f9d9a345a77ad8601f526739249054b1"
+        }
+      },
+      "stats": {
+        "likes": 0,
+        "adopts": 0,
+        "comments": 0,
+        "discussionNumber": 12,
+        "discussionUrl": "https://github.com/SparkBubble/agy-soul-cards/discussions/12"
+      },
+      "createdAt": "2026-12-22T06:09:32.496Z",
+      "updatedAt": "2026-12-22T06:09:32.496Z",
+      "inspirations": [
+        {
+          "name": "《明日方舟》安洁莉娜（非官方同人卡）"
         }
       ]
     }
